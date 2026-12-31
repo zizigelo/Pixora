@@ -1,0 +1,73 @@
+
+
+
+
+
+.box {
+  width: 450px;
+  margin: 40px auto;
+  padding: 32px;
+  background-color: #0a0a1a;
+  border: 2px solid #8b5cf6;
+  border-radius: 28px;
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+  text-align: center;
+  color: white;
+}
+
+.onvan {
+  margin-bottom: 6px;
+}
+
+.tamas-tozih {
+  color: #a9a7c4;
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+
+.input {
+  width: 100%;
+  height: 46px;
+  margin-bottom: 14px;
+  padding: 0 18px;
+  background: transparent;
+  border: 1px solid #3b3f8f;
+  border-radius: 30px;
+  outline: none;
+  color: white;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.matn {
+  width: 100%;
+  height: 70px;
+  margin-bottom: 14px;
+  /* padding:  8px; */
+  background: transparent;
+  /* border: 1px solid #3b3f8f; */
+  /* border-radius: 20px; */
+  outline: none;
+  resize: none;
+  color: white;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.input:focus,
+.matn:focus {
+  border-color: #8b5cf6;
+  box-shadow: 0 0 5px rgba(139, 92, 246, 0.6);
+}
+
+.dokme {
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #7c3aed, #2f80ff);
+  color: white;
+  font-size: 16px;
+  font-family: inherit;
+  cursor: pointer;
+}
